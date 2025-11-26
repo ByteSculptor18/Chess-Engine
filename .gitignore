@@ -1,0 +1,43 @@
+C++ specific artifacts
+
+*.o
+*.obj
+*.exe
+*.bin
+*.out
+*.so
+*.a
+*.lib
+*.dll
+*.class
+*.lo
+*.la
+*.ln
+
+Debug and temporary files
+
+*.swo
+*.swp
+*.tmp
+*.log
+*.bak
+*~
+*.DS_Store
+
+IDE and Build system files
+
+.vscode/
+.idea/
+build/
+Build/
+cmake-build*/
+nbproject/
+*.user
+*.suo
+*.pdb
+*.ipch
+
+Project specific executables (From your screenshot)
+
+Interactive_Chess_Game
+Interactive_Chess_Game.exe
